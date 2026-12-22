@@ -46,8 +46,8 @@ These bots need your wallet keys in a local config file. Keep that file private 
 
 ## Contact
 
-- Telegram: [personal](https://t.me/dalle_dai) · [channel](https://t.me/DalleDai)
-- X: [@Dalle_Dai](https://x.com/Dalle_Dai)
+- Telegram: [@DalleDai](https://t.me/DalleDai) · [@dalle_dai](https://t.me/dalle_dai)
+- X: [@DalleDaiHQ](https://x.com/DalleDaiHQ)
 - Email: cryptodai3@gmail.com
 
 Open an issue on the repo of the bot you are using for bugs or questions about it.
