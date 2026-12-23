@@ -2,7 +2,7 @@
 
 **Web3 automation, testnet tools and open-source projects.**
 
-I'm Mahesh, going by **DalleDai** on GitHub. I build and maintain open-source bots for Web3 testnets and airdrop campaigns, mostly in Python and JavaScript, along with the setup and safety guides that go with them.
+I'm Mahesh, going by **DalleDaiHQ** on GitHub. I build and maintain open-source bots for Web3 testnets and airdrop campaigns, mostly in Python and JavaScript, along with the setup and safety guides that go with them.
 
 ---
 
@@ -46,8 +46,7 @@ These bots need your wallet keys in a local config file. Keep that file private 
 
 ## Contact
 
-- Telegram: [@DalleDai](https://t.me/DalleDai) · [@dalle_dai](https://t.me/dalle_dai)
+- Telegram: [@dalle_dai](https://t.me/dalle_dai) (personal DM) · [@DalleDaiHQ](https://t.me/DalleDaiHQ) (channel)
 - X: [@DalleDaiHQ](https://x.com/DalleDaiHQ)
-- Email: cryptodai3@gmail.com
 
 Open an issue on the repo of the bot you are using for bugs or questions about it.
